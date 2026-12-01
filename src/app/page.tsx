@@ -141,7 +141,7 @@ export default function Home() {
       <section id="company" className="scroll-mt-28 border-y border-white/10 bg-[#121212] px-6 py-24 md:px-10 md:py-28">
         <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[1fr_1.2fr] md:items-start">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">Tenorq</p>
+            <p className="text-sm font-semibold tracking-[0.04em] text-blue-400">Tenorq Solutions Pvt Ltd</p>
             <h2 className="mt-5 text-3xl font-semibold tracking-tight text-white md:text-4xl">Technology for systems that matter.</h2>
           </div>
           <p className="text-lg leading-8 text-gray-400">We work across product engineering and financial technology to make complex operations more usable. Our focus is practical: understand the environment, build around its real constraints, and make the next step in modernisation easier to take.</p>
