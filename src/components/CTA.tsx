@@ -66,6 +66,7 @@ export function CTA() {
       <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-[0.85fr_1.15fr]">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">Contact</p>
+          <p className="mt-3 text-sm font-medium text-gray-300">Tenorq Solutions Pvt Ltd</p>
           <h2 className="mt-5 text-4xl font-semibold tracking-tight text-white md:text-5xl">Let’s talk about what you’re building.</h2>
           <p className="mt-6 max-w-md text-lg leading-8 text-gray-400">Tell us what you’re looking to modernise. We’ll get back to you to understand the problem and explore what could help.</p>
         </div>

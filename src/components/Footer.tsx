@@ -98,8 +98,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/5 text-xs font-medium tracking-widest text-[#9ca3af]/50 uppercase">
-          <span>© {currentYear} Tenorq. All rights reserved.</span>
+        <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/5 text-xs font-medium text-[#9ca3af]/70">
+          <span>© {currentYear} Tenorq Solutions Pvt Ltd. All rights reserved.</span>
           {/*
             TODO: Add links to Privacy Policy and Terms of Service when available
             */}
