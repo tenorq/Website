@@ -1,7 +1,16 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { KhanakPhone } from "@/components/KhanakPhone";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/NavBar";
+import { pageMetadata } from "@/lib/site";
+
+export const metadata: Metadata = pageMetadata({
+  title: "Tenorq products | UPI for co-operative banks in India",
+  description:
+    "A white-label UPI merchant platform for co-operative banks in India, and Khanak, a voice-first billing app coming soon. Built by Tenorq, a Pune fintech.",
+  path: "/products",
+});
 
 const modules = [
   ["Merchant onboarding", "Guide registration and activation with clear digital workflows."],

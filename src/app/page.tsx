@@ -1,5 +1,10 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { CTA } from "@/components/CTA";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 import { KhanakPhone } from "@/components/KhanakPhone";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
