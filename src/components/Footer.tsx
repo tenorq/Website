@@ -58,6 +58,17 @@ export function Footer() {
                   LinkedIn
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://x.com/tenorqhq"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Tenorq on X"
+                  className="transition-colors hover:text-[#2f5d8c]"
+                >
+                  X
+                </a>
+              </li>
               {/*
               <li>
                 <a href="#" className="hover:text-[#2f5d8c] transition-colors">
