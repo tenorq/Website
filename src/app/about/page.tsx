@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/NavBar";
-import { pageMetadata } from "@/lib/site";
+import { office, pageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
   title: "About Tenorq | Pune fintech for co-operative banks",
@@ -16,7 +16,6 @@ const facts = [
   ["Legal name", "Tenorq Solutions Pvt Ltd"],
   ["CIN", "U62020PN2026PTC263159"],
   ["Incorporated", "30 November 2026"],
-  ["Based in", "Pune, India"],
 ];
 
 export default function AboutPage() {
@@ -37,7 +36,7 @@ export default function AboutPage() {
             a voice-first billing app for everyday merchants.
           </p>
 
-          <dl className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <dl className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {facts.map(([term, detail]) => (
               <div key={term} className="border-t border-white/10 pt-5">
                 <dt className="text-sm text-gray-400">{term}</dt>
@@ -49,6 +48,13 @@ export default function AboutPage() {
               </div>
             ))}
           </dl>
+
+          <div className="mt-16 border-t border-white/10 pt-12">
+            <h2 className="text-sm font-semibold text-white">{office.label}</h2>
+            <address className="mt-3 max-w-md text-sm leading-6 text-gray-400 not-italic">
+              {office.text}
+            </address>
+          </div>
 
           <div className="mt-20 grid gap-12 border-t border-white/10 pt-12 md:grid-cols-2">
             <article>

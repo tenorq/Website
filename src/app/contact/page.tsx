@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { CTA } from "@/components/CTA";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/NavBar";
-import { pageMetadata } from "@/lib/site";
+import { office, pageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
   title: "Contact Tenorq | Pune fintech for co-operative banks",
@@ -33,9 +33,12 @@ export default function ContactPage() {
           >
             satvik@tenorq.com
           </a>
-          <p className="mt-6 text-sm leading-6 text-gray-400">
-            Tenorq Solutions Pvt Ltd · Pune, India
-          </p>
+          <div className="mt-10 border-t border-white/10 pt-5">
+            <h2 className="text-sm font-semibold text-white">{office.label}</h2>
+            <address className="mt-3 max-w-md text-sm leading-6 text-gray-400 not-italic">
+              {office.text}
+            </address>
+          </div>
           <a
             href="#cta"
             className="mt-8 inline-flex text-sm font-semibold text-blue-400"

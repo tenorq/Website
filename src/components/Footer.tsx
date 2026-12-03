@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { linkedInUrl } from "@/lib/site";
 import { Logo } from "./Logo";
 
 const companyLinks = [
@@ -49,7 +50,7 @@ export function Footer() {
               <li>hello@tenorq.com</li>
               <li>
                 <a
-                  href="https://www.linkedin.com/company/tenorq/"
+                  href={linkedInUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition-colors hover:text-[#2f5d8c]"
@@ -72,22 +73,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="footer-muted flex flex-col items-center justify-between border-t border-white/5 pt-8 text-xs font-medium md:flex-row">
+        <div className="footer-muted border-t border-white/5 pt-8 text-xs font-medium">
           <span>© {currentYear} Tenorq Solutions Pvt Ltd. All rights reserved.</span>
-          <div className="mt-4 flex gap-8 md:mt-0">
-            <Link
-              href="/privacy"
-              className="transition-colors hover:text-[#2f5d8c]"
-            >
-              Privacy (draft)
-            </Link>
-            <Link
-              href="/terms"
-              className="transition-colors hover:text-[#2f5d8c]"
-            >
-              Terms (draft)
-            </Link>
-          </div>
         </div>
       </div>
     </footer>

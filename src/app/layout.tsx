@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { ogImage, siteUrl } from "@/lib/site";
+import { linkedInUrl, office, ogImage, siteUrl } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,13 +13,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const title = "Tenorq | UPI merchant platform for co-operative banks";
+const title = "Tenorq | Technology for modern financial systems";
 const description =
-  "Tenorq is a Pune fintech. We build a white-label UPI merchant platform for co-operative banks in India, and Khanak, a voice-first billing app coming soon.";
-
-// TODO(seo): Add a schema.org PostalAddress for Pune once a street address is
-// published on the site. No street address exists anywhere in this repo, so
-// none is included here. Do not invent one.
+  "Tenorq builds modern software for financial institutions and businesses, connecting complex operations with simpler digital experiences.";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -38,10 +34,11 @@ const jsonLd = {
       },
       email: "hello@tenorq.com",
       foundingDate: "2026-11-30",
-      sameAs: [
-        "https://www.linkedin.com/company/tenorq/",
-        "https://x.com/tenorqhq",
-      ],
+      address: {
+        "@type": "PostalAddress",
+        ...office.address,
+      },
+      sameAs: [linkedInUrl, "https://x.com/tenorqhq"],
     },
     {
       "@type": "WebSite",
