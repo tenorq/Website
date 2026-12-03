@@ -10,8 +10,6 @@ const pages: {
   { path: "/products", priority: 0.9, changeFrequency: "monthly" },
   { path: "/products/merchant-platform", priority: 0.9, changeFrequency: "monthly" },
   { path: "/products/khanak", priority: 0.8, changeFrequency: "monthly" },
-  { path: "/about", priority: 0.7, changeFrequency: "monthly" },
-  { path: "/contact", priority: 0.7, changeFrequency: "monthly" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

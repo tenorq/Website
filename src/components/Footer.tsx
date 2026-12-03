@@ -3,14 +3,12 @@ import { linkedInUrl } from "@/lib/site";
 import { Logo } from "./Logo";
 
 const companyLinks = [
+  { href: "/#solutions", label: "Solutions" },
   { href: "/products", label: "Products" },
-  { href: "/products/merchant-platform", label: "Merchant Platform" },
+  { href: "/products/merchant-platform", label: "Merchant platform" },
   { href: "/products/khanak", label: "Khanak" },
-  { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
-  { href: "/#modernisation", label: "Modernisation" },
-  { href: "/#approach", label: "Approach" },
   { href: "/#company", label: "Company" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 export function Footer() {

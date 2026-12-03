@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { CTA } from "@/components/CTA";
-
-export const metadata: Metadata = {
-  alternates: { canonical: "/" },
-};
+import { Company } from "@/components/Company";
 import { KhanakPhone } from "@/components/KhanakPhone";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { Navbar } from "@/components/NavBar";
+import { Solutions } from "@/components/Solutions";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const focusAreas = [
   ["Legacy workflows", "Make essential operations easier to use without losing the systems and controls they rely on."],
@@ -35,6 +37,7 @@ export default function Home() {
     <main className="min-h-screen bg-[#0b0b0b]">
       <Navbar />
       <Hero />
+      <Solutions />
 
       <section id="modernisation" className="scroll-mt-28 border-y border-white/10 bg-[#121212] px-6 py-24 md:px-10 md:py-32">
         <div className="mx-auto max-w-6xl">
@@ -143,15 +146,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="company" className="scroll-mt-28 border-y border-white/10 bg-[#121212] px-6 py-24 md:px-10 md:py-28">
-        <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[1fr_1.2fr] md:items-start">
-          <div>
-            <p className="text-sm font-semibold tracking-[0.04em] text-blue-400">Tenorq Solutions Pvt Ltd</p>
-            <h2 className="mt-5 text-3xl font-semibold tracking-tight text-white md:text-4xl">Technology for systems that matter.</h2>
-          </div>
-          <p className="text-lg leading-8 text-gray-400">We work across product engineering and financial technology to make complex operations more usable. Our focus is practical: understand the environment, build around its real constraints, and make the next step in modernisation easier to take.</p>
-        </div>
-      </section>
+      <Company />
       <CTA />
       <Footer />
     </main>

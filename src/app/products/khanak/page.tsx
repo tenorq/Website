@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BackHome } from "@/components/BackHome";
 import { EarlyAccessForm } from "@/components/EarlyAccessForm";
 import { Footer } from "@/components/Footer";
 import { KhanakPhone } from "@/components/KhanakPhone";
@@ -92,6 +93,7 @@ export default function KhanakPage() {
       <section className="px-6 pb-16 pt-36 md:px-10 md:pb-24 md:pt-48">
         <div className="mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-[1.15fr_0.85fr] lg:gap-8">
           <div>
+            <BackHome />
             <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">
               A new product by Tenorq
             </p>
