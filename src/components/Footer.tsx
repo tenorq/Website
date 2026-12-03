@@ -1,12 +1,14 @@
 import Link from "next/link";
+import { linkedProducts } from "@/lib/solutions";
 import { linkedInUrl } from "@/lib/site";
 import { Logo } from "./Logo";
 
 const companyLinks = [
   { href: "/#solutions", label: "Solutions" },
-  { href: "/products", label: "Products" },
-  { href: "/products/merchant-platform", label: "Merchant platform" },
-  { href: "/products/khanak", label: "Khanak" },
+  ...linkedProducts().map((item) => ({
+    href: item.href ?? "/#solutions",
+    label: item.name,
+  })),
   { href: "/#company", label: "Company" },
   { href: "/#contact", label: "Contact" },
 ];

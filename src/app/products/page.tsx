@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { KhanakPhone } from "@/components/KhanakPhone";
-import { BackHome } from "@/components/BackHome";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/NavBar";
 import { pageMetadata } from "@/lib/site";
@@ -25,7 +24,6 @@ export default function ProductsPage() {
       <Navbar />
       <section className="px-6 pb-20 pt-36 md:px-10 md:pb-28 md:pt-48">
         <div className="mx-auto max-w-6xl">
-          <BackHome />
           <div className="max-w-4xl">
             <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">Products</p>
             <h1 className="mt-6 text-[clamp(2.25rem,9vw,3rem)] font-semibold leading-[1.06] tracking-[-0.045em] text-white md:text-7xl">Software for more connected financial operations.</h1>

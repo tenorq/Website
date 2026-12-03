@@ -34,8 +34,14 @@ export function Solutions() {
                   <li key={item.name}>
                     <p className="font-semibold text-white">
                       {item.href ? (
-                        <Link href={item.href} className="hover:underline">
+                        <Link
+                          href={item.href}
+                          className="inline-flex flex-wrap items-center gap-x-2 underline decoration-[#2f5d8c] decoration-2 underline-offset-4 transition-colors hover:text-blue-400"
+                        >
                           {item.name}
+                          <span className="text-xs font-semibold uppercase tracking-[0.12em] text-blue-400">
+                            View product <span aria-hidden="true">→</span>
+                          </span>
                         </Link>
                       ) : (
                         item.name

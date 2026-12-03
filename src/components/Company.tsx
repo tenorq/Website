@@ -46,48 +46,14 @@ export function Company() {
           </address>
         </div>
 
-        <div className="mt-16 grid gap-12 border-t border-white/10 pt-12 md:grid-cols-2">
-          <article>
-            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">
-              Product 01
-            </p>
-            <h3 className="mt-4 text-2xl font-semibold tracking-tight text-white">
-              UPI merchant platform
-            </h3>
-            <p className="mt-4 leading-7 text-gray-400">
-              White-label software for co-operative banks to onboard, manage
-              and serve UPI merchants. Bank teams and merchants each get a
-              dedicated experience.
-            </p>
-            <Link
-              href="/products/merchant-platform"
-              className="mt-6 inline-flex text-sm font-semibold text-blue-400"
-            >
-              Explore the platform <span aria-hidden="true">→</span>
-            </Link>
-          </article>
-          <article>
-            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">
-              Coming soon
-            </p>
-            <h3 className="mt-4 text-2xl font-semibold tracking-tight text-white">
-              Khanak
-            </h3>
-            <p className="mt-4 leading-7 text-gray-400">
-              A voice-first billing app for small retailers. Speak an order,
-              review the items and prepare a bill. It is not available to
-              download yet, and it does not replace the merchant platform.
-            </p>
-            <Link
-              href="/products/khanak"
-              className="mt-6 inline-flex text-sm font-semibold text-blue-400"
-            >
-              Explore Khanak <span aria-hidden="true">→</span>
-            </Link>
-          </article>
-        </div>
-
-        <p className="mt-16 text-lg leading-8 text-gray-400">
+        <p className="mt-12 text-lg leading-8 text-gray-400">
+          The product catalogue is in{" "}
+          <Link href="/#solutions" className="font-semibold text-blue-400">
+            Solutions
+          </Link>
+          .
+        </p>
+        <p className="mt-6 text-lg leading-8 text-gray-400">
           Tenorq was founded by Satvik Sachan.{" "}
           <Link href="/#contact" className="font-semibold text-blue-400">
             Contact the company

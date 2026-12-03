@@ -70,7 +70,15 @@ export function CTA() {
           <p className="mt-3 text-sm font-medium text-gray-300">Tenorq Solutions Pvt Ltd</p>
           <h2 className="mt-5 text-4xl font-semibold tracking-tight text-white md:text-5xl">Let’s talk about what you’re building.</h2>
           <p className="mt-6 max-w-md text-lg leading-8 text-gray-400">Tell us what you’re looking to modernise. We’ll get back to you to understand the problem and explore what could help.</p>
-          <a href="mailto:satvik@tenorq.com" className="mt-6 inline-flex text-lg font-semibold text-white underline decoration-[#2f5d8c] decoration-2 underline-offset-4">satvik@tenorq.com</a>
+          <a href="mailto:hello@tenorq.com" className="mt-6 inline-flex text-lg font-semibold text-white underline decoration-[#2f5d8c] decoration-2 underline-offset-4">hello@tenorq.com</a>
+          <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+            <li>
+              <a href="https://www.linkedin.com/in/satviksachan" target="_blank" rel="noopener noreferrer" className="text-blue-400 underline decoration-[#2f5d8c] underline-offset-4" aria-label="Satvik Sachan on LinkedIn">LinkedIn</a>
+            </li>
+            <li>
+              <a href="https://x.com/tenorqhq" target="_blank" rel="noopener noreferrer" className="text-blue-400 underline decoration-[#2f5d8c] underline-offset-4" aria-label="Tenorq on X">X</a>
+            </li>
+          </ul>
           <h3 className="mt-8 text-sm font-semibold text-white">{office.label}</h3>
           <address className="mt-3 max-w-md text-sm leading-6 text-gray-400 not-italic">{office.text}</address>
         </div>

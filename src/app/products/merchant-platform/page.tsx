@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { BackHome } from "@/components/BackHome";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/NavBar";
 import { pageMetadata } from "@/lib/site";
@@ -84,7 +83,6 @@ export default function MerchantPlatformPage() {
 
       <section className="px-6 pb-16 pt-36 md:px-10 md:pb-24 md:pt-48">
         <div className="mx-auto max-w-6xl">
-          <BackHome />
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">
             Tenorq · Product 01
           </p>

@@ -10,6 +10,12 @@ export type SolutionCategory = {
   items: SolutionItem[];
 };
 
+export function linkedProducts(): SolutionItem[] {
+  return solutions.flatMap((category) =>
+    category.items.filter((item) => item.href),
+  );
+}
+
 export const solutions: SolutionCategory[] = [
   {
     title: "Customer onboarding",
@@ -50,6 +56,13 @@ export const solutions: SolutionCategory[] = [
           "Bank-branded app and portal for merchant onboarding, store QR and reports.",
         href: "/products/merchant-platform",
       },
+      {
+        name: "Khanak",
+        brief:
+          "Voice-first billing for everyday merchants. Speak an order, review the items and prepare a bill.",
+        href: "/products/khanak",
+        comingSoon: true,
+      },
     ],
   },
   {
@@ -72,7 +85,6 @@ export const solutions: SolutionCategory[] = [
       {
         name: "MFA Authentication",
         brief: "Device-bound TOTP authentication for secure banking access.",
-        comingSoon: true,
       },
     ],
   },
@@ -83,7 +95,6 @@ export const solutions: SolutionCategory[] = [
         name: "Notifyr",
         brief:
           "Campaign, banner and notification management for customer engagement.",
-        comingSoon: true,
       },
     ],
   },
