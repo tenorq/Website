@@ -21,9 +21,10 @@ export function Company() {
           Tenorq Solutions Pvt Ltd
         </h2>
         <p className="mt-6 max-w-2xl text-lg leading-8 text-gray-400">
-          Tenorq Solutions Pvt Ltd is a Pune fintech. We build a white-label
-          UPI merchant platform for co-operative banks in India, and Khanak, a
-          voice-first billing app for everyday merchants.
+          Tenorq Solutions Pvt Ltd is a Pune fintech. We build software for
+          financial institutions and businesses, including a white-label UPI
+          merchant platform and Khanak, a voice-first billing app for everyday
+          merchants.
         </p>
 
         <dl className="mt-14 grid gap-8 sm:grid-cols-3">

@@ -6,9 +6,9 @@ import { Navbar } from "@/components/NavBar";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
-  title: "UPI merchant platform for co-operative banks | Tenorq",
+  title: "UPI merchant platform for institutions | Tenorq",
   description:
-    "White-label UPI merchant platform for co-operative banks in India. Onboard, manage and serve UPI merchants from one system, built in Pune by Tenorq.",
+    "White-label UPI merchant platform for financial institutions in India, including co-operative banks, NBFCs and other lenders. Built in Pune by Tenorq.",
   path: "/products/merchant-platform",
 });
 
@@ -21,7 +21,7 @@ const capabilities = [
   [
     "02",
     "Manage",
-    "Give co-operative bank teams a shared view of merchants and their day-to-day operations.",
+    "Give institution teams a shared view of merchants and their day-to-day operations.",
   ],
   [
     "03",
@@ -45,7 +45,7 @@ const bankScreens = [
   },
   {
     src: "/images/products/bank-transactions.png",
-    alt: "Transaction management view for bank teams",
+    alt: "Transaction management view for institution teams",
     title: "Activity that is easier to follow",
     description:
       "Review transaction records and operational details in one workspace.",
@@ -87,13 +87,14 @@ export default function MerchantPlatformPage() {
             Tenorq · Product 01
           </p>
           <h1 className="mt-6 max-w-5xl text-[clamp(2.15rem,5vw,3.75rem)] font-semibold leading-[1.08] tracking-[-0.045em] text-white">
-            White-label UPI merchant platform for co-operative banks in India.
+            White-label UPI merchant platform for financial institutions in India.
           </h1>
           <div className="mt-8 max-w-xl">
             <p className="text-lg leading-8 text-gray-400">
-              A configurable platform for co-operative banks to onboard, manage
-              and serve UPI merchants, with dedicated experiences for operations
-              teams and the businesses they support. Built in Pune.
+              A configurable platform for co-operative banks, NBFCs and other
+              lenders to onboard, manage and serve UPI merchants, with dedicated
+              experiences for operations teams and the businesses they support.
+              Built in Pune.
             </p>
             <Link
               href="/#contact"
@@ -107,10 +108,13 @@ export default function MerchantPlatformPage() {
               Co-operative banks
             </span>
             <span className="rounded-full border border-white/10 px-4 py-2">
-              UPI collections
+              NBFCs
             </span>
             <span className="rounded-full border border-white/10 px-4 py-2">
-              India
+              Other lenders
+            </span>
+            <span className="rounded-full border border-white/10 px-4 py-2">
+              UPI collections
             </span>
           </div>
         </div>
@@ -129,8 +133,8 @@ export default function MerchantPlatformPage() {
             </div>
             <p className="max-w-xl text-lg leading-8 text-gray-400">
               Bring essential merchant operations into digital workflows for
-              co-operative banks in India, designed to work together and adapt
-              to each bank’s environment.
+              financial institutions in India, designed to work together and
+              adapt to each institution’s environment.
             </p>
           </div>
           <div className="mt-12 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -153,14 +157,14 @@ export default function MerchantPlatformPage() {
         <div className="mx-auto max-w-6xl">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">
-              For bank teams
+              For institution teams
             </p>
             <h2 className="mt-5 text-3xl font-semibold tracking-tight text-white md:text-5xl">
               A clearer view of the merchant network.
             </h2>
             <p className="mt-6 text-lg leading-8 text-gray-400">
-              Web tools for co-operative bank teams responsible for merchant
-              onboarding, oversight and UPI operations.
+              Web tools for teams responsible for merchant onboarding, oversight
+              and UPI operations.
             </p>
           </div>
           <div className="mt-12 grid gap-8 lg:grid-cols-2">
@@ -171,7 +175,7 @@ export default function MerchantPlatformPage() {
               >
                 <div className="border-b border-white/10 px-5 py-4 md:px-6">
                   <span className="text-xs font-medium uppercase tracking-[0.14em] text-blue-400">
-                    0{index + 1} · Bank workspace
+                    0{index + 1} · Institution workspace
                   </span>
                   <h3 className="mt-2 text-lg font-semibold text-white">
                     {screen.title}
@@ -248,8 +252,8 @@ export default function MerchantPlatformPage() {
               Modernisation that works with the way your teams operate.
             </h2>
             <p className="mt-4 leading-7 text-gray-400">
-              Explore how the platform can fit your co-operative bank’s
-              workflows, systems and merchant needs.
+              Explore how the platform can fit your institution’s workflows,
+              systems and merchant needs.
             </p>
           </div>
           <Link

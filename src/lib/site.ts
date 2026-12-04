@@ -28,7 +28,7 @@ export const ogImage = {
   url: "/og.png",
   width: 1200,
   height: 630,
-  alt: "Tenorq, a Pune fintech. White-label UPI merchant platform for co-operative banks in India.",
+  alt: "Tenorq, a Pune fintech. White-label UPI merchant platform for financial institutions in India.",
   type: "image/png",
 } as const;
 

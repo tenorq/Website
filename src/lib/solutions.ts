@@ -53,7 +53,7 @@ export const solutions: SolutionCategory[] = [
       {
         name: "Merchant Payment Solution",
         brief:
-          "Bank-branded app and portal for merchant onboarding, store QR and reports.",
+          "Institution-branded app and portal for merchant onboarding, store QR and reports.",
         href: "/products/merchant-platform",
       },
       {
