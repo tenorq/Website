@@ -1,22 +1,38 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useSyncExternalStore } from "react";
+
+const listeners = new Set<() => void>();
+
+function subscribe(listener: () => void) {
+  listeners.add(listener);
+  return () => listeners.delete(listener);
+}
+
+function getSnapshot() {
+  return window.localStorage.getItem("tenorq-theme") === "dark";
+}
+
+function getServerSnapshot() {
+  return false;
+}
+
+function emit() {
+  listeners.forEach((listener) => listener());
+}
 
 export function ThemeToggle() {
-  const [dark, setDark] = useState(false);
+  const dark = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
   useEffect(() => {
-    const saved = window.localStorage.getItem("tenorq-theme");
-    const enabled = saved === "dark";
-    setDark(enabled);
-    document.documentElement.dataset.theme = enabled ? "dark" : "light";
-  }, []);
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+  }, [dark]);
 
   function toggle() {
     const next = !dark;
-    setDark(next);
     document.documentElement.dataset.theme = next ? "dark" : "light";
     window.localStorage.setItem("tenorq-theme", next ? "dark" : "light");
+    emit();
   }
 
   return (

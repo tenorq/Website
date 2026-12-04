@@ -1,9 +1,14 @@
-import Image from "next/image";
+import type { Metadata } from "next";
 import { CTA } from "@/components/CTA";
-import { KhanakPhone } from "@/components/KhanakPhone";
+import { Company } from "@/components/Company";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { Navbar } from "@/components/NavBar";
+import { Solutions } from "@/components/Solutions";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const focusAreas = [
   ["Legacy workflows", "Make essential operations easier to use without losing the systems and controls they rely on."],
@@ -30,6 +35,7 @@ export default function Home() {
     <main className="min-h-screen bg-[#0b0b0b]">
       <Navbar />
       <Hero />
+      <Solutions />
 
       <section id="modernisation" className="scroll-mt-28 border-y border-white/10 bg-[#121212] px-6 py-24 md:px-10 md:py-32">
         <div className="mx-auto max-w-6xl">
@@ -46,47 +52,6 @@ export default function Home() {
                 <p className="mt-3 leading-7 text-gray-400">{description}</p>
               </article>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section id="products" className="scroll-mt-28 px-6 py-24 md:px-10 md:py-32">
-        <div className="mx-auto max-w-6xl">
-          <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-            <div className="max-w-3xl">
-              <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">Products</p>
-              <h2 className="mt-5 text-3xl font-semibold tracking-tight text-white md:text-5xl">Built for the work behind modern financial services.</h2>
-              <p className="mt-6 text-lg leading-8 text-gray-400">Our merchant platform brings bank teams and merchants into a more connected way of working.</p>
-            </div>
-            <a href="/products" className="text-sm font-semibold text-blue-400 transition-colors hover:text-white">View products <span aria-hidden="true">→</span></a>
-          </div>
-
-          <a href="/products/merchant-platform" className="group mt-12 grid overflow-hidden rounded-3xl border border-white/10 bg-[#121212] transition-colors hover:border-blue-500/40 md:grid-cols-[0.85fr_1.15fr]">
-            <div className="flex flex-col items-start justify-center p-8 md:p-12">
-              <span className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">Merchant Platform</span>
-              <h3 className="mt-5 text-3xl font-semibold tracking-tight text-white md:text-4xl">A clearer way to manage the merchant lifecycle.</h3>
-              <p className="mt-5 leading-7 text-gray-400">Digital tools for onboarding, merchant management and payment operations, designed for banks and the businesses they serve.</p>
-              <span className="mt-8 text-sm font-semibold text-blue-400">Explore the platform <span aria-hidden="true">→</span></span>
-            </div>
-            <div className="flex items-center overflow-hidden bg-white p-3 sm:p-5 md:p-8">
-              <Image src="/images/products/bank-dashboard.png" alt="Merchant platform bank operations dashboard" width={1554} height={1082} priority className="h-auto w-full rounded-lg border border-slate-200 shadow-xl" sizes="(max-width: 768px) 100vw, 55vw" />
-            </div>
-          </a>
-        </div>
-      </section>
-
-      <section className="scroll-mt-28 border-y border-white/10 bg-[#121212] px-6 py-24 md:px-10 md:py-28">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">Newest product</p>
-            <h2 className="mt-5 text-3xl font-semibold tracking-tight text-white md:text-5xl">Introducing Khanak</h2>
-            <p className="mt-5 text-xl font-medium text-white">Voice-first billing for everyday businesses.</p>
-            <p className="mt-5 max-w-xl text-lg leading-8 text-gray-400">Meet our newest product, for small merchants who want to make a customer bill by speaking the order. It sits alongside the merchant platform. It does not replace it.</p>
-            <p className="mt-6 w-fit rounded-full border border-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] khanak-kicker">Coming soon</p>
-            <a href="/products/khanak" className="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-blue-600 px-6 text-sm font-semibold text-white transition-colors hover:bg-blue-500">Explore Khanak</a>
-          </div>
-          <div className="flex justify-center lg:justify-end">
-            <KhanakPhone sizes="220px" className="w-full max-w-[220px]" />
           </div>
         </div>
       </section>
@@ -138,15 +103,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="company" className="scroll-mt-28 border-y border-white/10 bg-[#121212] px-6 py-24 md:px-10 md:py-28">
-        <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[1fr_1.2fr] md:items-start">
-          <div>
-            <p className="text-sm font-semibold tracking-[0.04em] text-blue-400">Tenorq Solutions Pvt Ltd</p>
-            <h2 className="mt-5 text-3xl font-semibold tracking-tight text-white md:text-4xl">Technology for systems that matter.</h2>
-          </div>
-          <p className="text-lg leading-8 text-gray-400">We work across product engineering and financial technology to make complex operations more usable. Our focus is practical: understand the environment, build around its real constraints, and make the next step in modernisation easier to take.</p>
-        </div>
-      </section>
+      <Company />
       <CTA />
       <Footer />
     </main>

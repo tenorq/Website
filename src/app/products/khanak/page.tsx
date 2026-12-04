@@ -8,11 +8,15 @@ export const metadata: Metadata = {
   title: "Khanak | Coming soon · Tenorq",
   description:
     "Khanak is Tenorq’s voice-first billing app for small retailers. Speak an order, review the items and prepare a ready-to-pay bill. Coming soon.",
+  alternates: { canonical: "/products/khanak" },
   openGraph: {
     title: "Khanak | Coming soon · Tenorq",
     description:
       "A voice-first billing app for everyday merchants. Speak an order, review the items and prepare a bill. Coming soon.",
     type: "website",
+    url: "/products/khanak",
+    siteName: "Tenorq",
+    locale: "en_IN",
     images: [
       {
         url: "/images/products/khanak-home.png",

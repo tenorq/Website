@@ -1,6 +1,16 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/NavBar";
-import Image from "next/image";
+import { pageMetadata } from "@/lib/site";
+
+export const metadata: Metadata = pageMetadata({
+  title: "UPI merchant platform for co-operative banks | Tenorq",
+  description:
+    "White-label UPI merchant platform for co-operative banks in India. Onboard, manage and serve UPI merchants from one system, built in Pune by Tenorq.",
+  path: "/products/merchant-platform",
+});
 
 const capabilities = [
   [
@@ -11,12 +21,12 @@ const capabilities = [
   [
     "02",
     "Manage",
-    "Give bank teams a shared view of merchants and their day-to-day operations.",
+    "Give co-operative bank teams a shared view of merchants and their day-to-day operations.",
   ],
   [
     "03",
     "Collect",
-    "Put practical payment tools and activity in reach for merchants.",
+    "Put UPI collection tools and payment activity in reach for merchants.",
   ],
   [
     "04",
@@ -76,33 +86,31 @@ export default function MerchantPlatformPage() {
           <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">
             Tenorq · Product 01
           </p>
-          <div className="mt-6 grid gap-8 md:grid-cols-[1.2fr_0.8fr] md:items-end">
-            <h1 className="max-w-4xl text-[clamp(2.25rem,9vw,3rem)] font-semibold leading-[1.05] tracking-[-0.045em] text-white md:text-7xl">
-              Merchant operations, connected.
-            </h1>
-            <div className="max-w-xl">
-              <p className="text-lg leading-8 text-gray-400">
-                A configurable digital platform for banks to onboard, manage and
-                serve merchants, with dedicated experiences for operations teams
-                and the businesses they support.
-              </p>
-              <a
-                href="/#cta"
-                className="mt-7 inline-flex min-h-12 items-center rounded-full bg-blue-600 px-6 text-sm font-semibold text-white transition-colors hover:bg-blue-500"
-              >
-                Talk to us
-              </a>
-            </div>
+          <h1 className="mt-6 max-w-5xl text-[clamp(2.15rem,5vw,3.75rem)] font-semibold leading-[1.08] tracking-[-0.045em] text-white">
+            White-label UPI merchant platform for co-operative banks in India.
+          </h1>
+          <div className="mt-8 max-w-xl">
+            <p className="text-lg leading-8 text-gray-400">
+              A configurable platform for co-operative banks to onboard, manage
+              and serve UPI merchants, with dedicated experiences for operations
+              teams and the businesses they support. Built in Pune.
+            </p>
+            <Link
+              href="/#contact"
+              className="mt-7 inline-flex min-h-12 items-center rounded-full bg-blue-600 px-6 text-sm font-semibold text-white transition-colors hover:bg-blue-500"
+            >
+              Talk to us
+            </Link>
           </div>
           <div className="mt-12 flex flex-wrap gap-3 border-t border-white/10 pt-6 text-sm text-gray-400">
             <span className="rounded-full border border-white/10 px-4 py-2">
-              Bank operations
+              Co-operative banks
             </span>
             <span className="rounded-full border border-white/10 px-4 py-2">
-              Merchant app
+              UPI collections
             </span>
             <span className="rounded-full border border-white/10 px-4 py-2">
-              Connected workflows
+              India
             </span>
           </div>
         </div>
@@ -116,13 +124,13 @@ export default function MerchantPlatformPage() {
                 One connected platform
               </p>
               <h2 className="mt-5 text-3xl font-semibold tracking-tight text-white md:text-5xl">
-                Support the work across a merchant’s lifecycle.
+                Support the work across a UPI merchant’s lifecycle.
               </h2>
             </div>
             <p className="max-w-xl text-lg leading-8 text-gray-400">
-              Bring essential merchant operations into a set of digital
-              workflows, designed to work together and adapt to the bank’s
-              environment.
+              Bring essential merchant operations into digital workflows for
+              co-operative banks in India, designed to work together and adapt
+              to each bank’s environment.
             </p>
           </div>
           <div className="mt-12 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -151,8 +159,8 @@ export default function MerchantPlatformPage() {
               A clearer view of the merchant network.
             </h2>
             <p className="mt-6 text-lg leading-8 text-gray-400">
-              Web tools for teams responsible for merchant onboarding, oversight
-              and payment operations.
+              Web tools for co-operative bank teams responsible for merchant
+              onboarding, oversight and UPI operations.
             </p>
           </div>
           <div className="mt-12 grid gap-8 lg:grid-cols-2">
@@ -198,7 +206,7 @@ export default function MerchantPlatformPage() {
               Useful tools, right in their hands.
             </h2>
             <p className="mt-6 text-lg leading-8 text-gray-400">
-              A mobile experience that brings payment activity and everyday
+              A mobile experience that brings UPI payment activity and everyday
               merchant tasks together in one place.
             </p>
             <p className="mt-8 border-l-2 border-blue-500 pl-4 text-sm leading-6 text-gray-400">
@@ -240,16 +248,16 @@ export default function MerchantPlatformPage() {
               Modernisation that works with the way your teams operate.
             </h2>
             <p className="mt-4 leading-7 text-gray-400">
-              Explore how the platform can fit your institution’s workflows,
-              systems and merchant needs.
+              Explore how the platform can fit your co-operative bank’s
+              workflows, systems and merchant needs.
             </p>
           </div>
-          <a
-            href="/#cta"
+          <Link
+            href="/#contact"
             className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full bg-blue-600 px-6 text-sm font-semibold text-white transition-colors hover:bg-blue-500"
           >
             Start a conversation
-          </a>
+          </Link>
         </div>
       </section>
       <Footer />

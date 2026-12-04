@@ -123,3 +123,7 @@ html[data-theme="dark"] .khanak-mark { border-color: #3dbe78; }
 @media (prefers-reduced-motion: reduce) {
   .khanak-phone-tilt { transform: none; }
 }
+
+/* Footer secondary text. Meets WCAG AA on the light background and on #0b0b0b. */
+.footer-muted { color: #243044; }
+html[data-theme="dark"] .footer-muted { color: #c5ced8; }
