@@ -6,15 +6,15 @@ import { Navbar } from "@/components/NavBar";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Tenorq products | UPI for co-operative banks in India",
+  title: "Tenorq products | UPI for financial institutions",
   description:
-    "A white-label UPI merchant platform for co-operative banks in India, and Khanak, a voice-first billing app coming soon. Built by Tenorq, a Pune fintech.",
+    "A white-label UPI merchant platform for financial institutions and businesses in India, and Khanak, a voice-first billing app coming soon.",
   path: "/products",
 });
 
 const modules = [
   ["Merchant onboarding", "Guide registration and activation with clear digital workflows."],
-  ["Bank operations", "Help teams manage merchant profiles and monitor activity."],
+  ["Institution operations", "Help teams manage merchant profiles and monitor activity."],
   ["Merchant experience", "Give businesses accessible tools to manage payment operations."],
 ];
 
@@ -27,13 +27,13 @@ export default function ProductsPage() {
           <div className="max-w-4xl">
             <p className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">Products</p>
             <h1 className="mt-6 text-[clamp(2.25rem,9vw,3rem)] font-semibold leading-[1.06] tracking-[-0.045em] text-white md:text-7xl">Software for more connected financial operations.</h1>
-            <p className="mt-7 max-w-2xl text-lg leading-8 text-gray-400">A growing portfolio of technology for institutions and businesses. The merchant platform is for banks. Khanak, still in development, is a voice-first billing app for small retailers.</p>
+            <p className="mt-7 max-w-2xl text-lg leading-8 text-gray-400">A growing portfolio of technology for financial institutions and businesses. The merchant platform is for co-operative banks, NBFCs and other lenders. Khanak, still in development, is a voice-first billing app for small retailers.</p>
           </div>
 
           <a href="/products/merchant-platform" className="group mt-14 grid overflow-hidden rounded-3xl border border-white/10 bg-[#121212] transition-colors hover:border-blue-500/40 md:grid-cols-[0.85fr_1.15fr]">
             <div className="flex flex-col items-start justify-center p-8 md:p-12">
               <span className="text-sm font-semibold uppercase tracking-[0.16em] text-blue-400">01 · Merchant Platform</span>
-              <h2 className="mt-5 text-3xl font-semibold tracking-tight text-white md:text-4xl">A connected toolkit for bank teams and merchants.</h2>
+              <h2 className="mt-5 text-3xl font-semibold tracking-tight text-white md:text-4xl">A connected toolkit for institution teams and merchants.</h2>
               <p className="mt-5 leading-7 text-gray-400">Support the merchant lifecycle across onboarding, payment operations and day-to-day management.</p>
               <span className="mt-8 text-sm font-semibold text-blue-400">Explore the platform <span aria-hidden="true">→</span></span>
             </div>
